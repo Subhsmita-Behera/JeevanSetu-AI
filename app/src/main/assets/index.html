@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JeevanSetu AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>❤️ JeevanSetu AI</h1>
+    <p class="subtitle">Your Personal Safety Assistant</p>
+
+    <div class="status">
+        <span class="dot"></span>
+        Safety System Ready
+    </div>
+
+    <button class="sos" onclick="sendSOS()">🆘 SOS Emergency</button>
+    <button onclick="startVoice()">🎤 Voice Help</button>
+    <button onclick="toggleRecording()">📊 Start / Stop Recording</button>
+    <button onclick="shareLocation()">📍 Start GPS Monitoring</button>
+    <button onclick="testSMS()">📩 Test Family SMS</button>
+    <button onclick="cancelAlert()">✅ I'm OK - Cancel Alert</button>
+
+    <p class="note">In an emergency, contact local emergency services directly if possible.</p>
+</div>
+
+<script>
+    function sendSOS() {
+        if (window.Android) Android.sendSOS();
+        else alert("Emergency feature is unavailable.");
+    }
+
+    function startVoice() {
+        if (window.Android) Android.startVoice();
+        else alert("Voice feature is unavailable.");
+    }
+
+    function toggleRecording() {
+        if (window.Android) Android.toggleRecording();
+        else alert("Recording feature is unavailable.");
+    }
+
+    function shareLocation() {
+        if (window.Android) Android.shareLocation();
+        else alert("GPS feature is unavailable.");
+    }
+
+    function testSMS() {
+        if (window.Android) Android.testSMS();
+        else alert("SMS feature is unavailable.");
+    }
+
+    function cancelAlert() {
+        if (window.Android) Android.cancelAlert();
+        else alert("Cancel feature is unavailable.");
+    }
+</script>
+</body>
+</html>
