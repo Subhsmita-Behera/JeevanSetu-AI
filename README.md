@@ -1,176 +1,89 @@
-\# JeevanSetu AI 🛡️
+# Jeevan Setu AI 🛡️
 
+### AI-Assisted Personal Safety and Emergency Assistance Application
 
+Jeevan Setu AI is an Android application project focused on personal safety and emergency assistance. The goal is to help users seek support during emergencies through SOS functionality, location tracking, and planned voice-triggered assistance.
 
-\*\*Your Personal Safety and Emergency Assistance App\*\*
+> **Project status:** In development. Features described as planned or under development are not yet claimed as fully functional.
 
+## 🎯 Objectives
 
+- Provide a simple interface for emergency assistance.
+- Develop an SOS workflow for contacting trusted people.
+- Explore location sharing during emergencies.
+- Investigate voice-triggered emergency assistance.
+- Explore background monitoring within Android's permission and battery restrictions.
 
-JeevanSetu AI is an Android safety application developed using Kotlin. Its goal is to help users respond to emergencies through fall detection, location tracking, and SOS alerts to trusted contacts.
+## ✨ Planned Features
 
+- **SOS Assistance:** Initiate an emergency alert.
+- **Location Tracking:** Obtain the user's location with appropriate permission.
+- **Trusted Contacts:** Support emergency notifications to selected contacts.
+- **Voice-Triggered Assistance:** Explore voice-based emergency activation.
+- **Background Monitoring:** Investigate supported background operation and its limitations.
+- **Safety-Focused Interface:** Make emergency controls clear and accessible.
 
+*Feature availability depends on implementation, permissions, device compatibility, and testing.*
 
-\## 🚀 Features
+## 🛠️ Technology Stack
 
+- **Programming language:** Kotlin
+- **Platform:** Android
+- **Build system:** Gradle
+- **Development environment:** Android Studio
+- **Device capabilities:** Location services and Android permissions
 
+## 📱 Platform Requirements
 
-\- \*\*Fall Detection:\*\* Uses phone motion sensors to detect possible falls.
+- Android device or emulator
+- Android Studio
+- Compatible Android SDK and Gradle configuration
+- Permissions enabled as required by implemented features
 
-\- \*\*GPS Location Tracking:\*\* Retrieves the user's location for emergency assistance.
+## 🚀 Getting Started
 
-\- \*\*Emergency SOS:\*\* Supports emergency alerts to trusted contacts.
+1. Clone the repository:
 
-\- \*\*Background Monitoring:\*\* Uses an Android foreground service for monitoring when permitted.
+   ```bash
+   git clone https://github.com/Subhsmita-Behera/JeevanSetu-AI.git
+   ```
 
-\- \*\*Voice Assistance:\*\* Provides a voice-based emergency assistance flow.
+2. Open Android Studio.
+3. Select **Open** and choose the cloned project folder.
+4. Allow Gradle to sync.
+5. Connect an Android device or start an emulator.
+6. Build and run the application.
 
-\- \*\*Trusted Contact:\*\* Allows users to configure an emergency contact.
+Follow the project's Gradle and Android SDK configuration if additional setup is required.
 
-\- \*\*Safety-Focused Design:\*\* Includes monitoring controls and an option to cancel a possible false alarm.
+## 🔐 Privacy and Safety
 
+- Request only the Android permissions required by implemented features.
+- Handle location and contact information responsibly.
+- Test emergency alerts with consenting participants.
+- Do not rely on this app as a replacement for official emergency services.
+- Do not publish passwords, API keys, or private user information.
 
+## 🧪 Testing
 
-\*Feature availability depends on device capabilities, permissions, configuration, and testing. Continuous background voice detection and reliable emergency-message delivery are not guaranteed.\*
+Test implemented features on a physical device where possible. Verify permission handling, location accuracy, notification delivery, background restrictions, and emergency-contact workflows before describing them as production-ready.
 
+## 🔮 Future Enhancements
 
+- More reliable emergency-alert delivery
+- Improved trusted-contact management
+- Voice-triggered SOS after appropriate testing
+- Fall-detection research and validation
+- Battery-efficient background operation
+- Improved accessibility and user experience
 
-\## 🛠️ Technologies Used
+## 👩‍💻 Developer
 
+**Subhasmita Behera**
 
+- GitHub: [Subhsmita-Behera](https://github.com/Subhsmita-Behera)
+- Project Repository: [JeevanSetu-AI](https://github.com/Subhsmita-Behera/JeevanSetu-AI)
 
-\- \*\*Language:\*\* Kotlin
+---
 
-\- \*\*Platform:\*\* Android
-
-\- \*\*IDE:\*\* Android Studio
-
-\- \*\*Build System:\*\* Gradle
-
-\- \*\*Location Services:\*\* Google Play Services Location API
-
-\- \*\*Sensors:\*\* Android Sensor Framework
-
-\- \*\*Emergency Communication:\*\* SMS functionality, subject to Android permissions and device support
-
-
-
-\## 📱 Requirements
-
-
-
-\- Android Studio
-
-\- Android SDK compatible with the project configuration
-
-\- Android device or emulator
-
-\- Location and notification permissions, as applicable
-
-\- A compatible device and SIM card for SMS-based alerts
-
-
-
-\## ⚙️ How to Run
-
-
-
-1\. Clone the repository:
-
-
-
-&#x20;  ```bash
-
-&#x20;  git clone https://github.com/Subhsmita-Behera/JeevanSetu-AI.git
-
-&#x20;  ```
-
-
-
-2\. Open the project in Android Studio.
-
-
-
-3\. Allow Gradle to sync and download the required dependencies.
-
-
-
-4\. Connect an Android device or start an emulator.
-
-
-
-5\. Build and run the application.
-
-
-
-6\. Configure a trusted emergency contact and grant the necessary permissions before testing.
-
-
-
-\## 🔐 Permissions and Safety
-
-
-
-JeevanSetu AI may require location, notification, SMS, and microphone permissions depending on the feature being used.
-
-
-
-\- Grant only the permissions needed for the features you use.
-
-\- Test alerts with a consenting trusted contact.
-
-\- Verify location accuracy and message behavior before relying on the app.
-
-\- Fall detection may produce false alarms and is not a substitute for medical or emergency services.
-
-\- Android background execution restrictions may affect monitoring on some devices.
-
-
-
-\## 🗺️ Future Improvements
-
-
-
-\- Improve fall-detection accuracy and false-alarm handling.
-
-\- Add multilingual voice assistance.
-
-\- Improve background monitoring reliability.
-
-\- Add a secure trusted-contact management system.
-
-\- Improve emergency notification delivery and status reporting.
-
-\- Conduct broader device and real-world safety testing.
-
-
-
-\## 👩‍💻 Project Status
-
-
-
-JeevanSetu AI is an ongoing Android development project. Features are being developed and tested incrementally.
-
-
-
-\## 🤝 Contributions
-
-
-
-Suggestions, bug reports, and contributions are welcome. Please test changes carefully, especially those involving emergency alerts and personal location data.
-
-
-
-\## 📄 License
-
-
-
-No license has been specified yet. Please add a suitable open-source license before permitting others to reuse or distribute this project.
-
-
-
-\---
-
-
-
-\*\*Built with ❤️ to make emergency assistance more accessible.\*\*
-
+*Jeevan Setu AI is a personal safety application project under active development.*
